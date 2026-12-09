@@ -32,7 +32,7 @@
 <body>
 <main>
   <h1>Gizlilik Politikası</h1>
-  <p class="sub">Otobüs Firması Patronu (iOS) · Son güncelleme: 4 Aralık 2026</p>
+  <p class="sub">Otobüs Firması Patronu (iOS) · Son güncelleme: 9 Aralık 2026</p>
 
   <p>Bu sayfa, İsmail Onur Ceylan ("biz") tarafından yayımlanan Otobüs Firması Patronu oyununda hangi verilerin nerede durduğunu ve kimlerle paylaşıldığını sade bir dille anlatır.</p>
 
@@ -43,15 +43,27 @@
       <li>Oyun kaydın yalnızca kendi cihazında durur. Bizim bir sunucumuz yok; kaydın bize gelmez.</li>
       <li>Oyunda yalnızca senin başlattığın ödüllü reklamlar var. Reklamları Google AdMob gösterir; reklamla ilgili veriler Google tarafından işlenir.</li>
       <li>Satın alımlar Apple üzerinden yapılır. Ödeme bilgilerin bize ulaşmaz.</li>
+      <li>Oyunu geliştirmek için Google Firebase Analytics ile anonim oyun istatistikleri toplanır (hangi adımlara gelindiği, oturum süresi gibi). Adın, firma adın ya da yazdığın hiçbir şey gönderilmez; bu veriler reklam için kullanılmaz ve satılmaz.</li>
       <li>Bildirimler cihazının kendi içinde planlanır; bunun için hiçbir veri cihazından çıkmaz.</li>
       <li>Oyun çocuklara yönelik değildir.</li>
     </ul>
   </div>
 
   <h2>1. Bizim topladığımız veriler</h2>
-  <p>Biz senden kişisel veri toplamıyoruz. Oyunu oynamak için hesap açman, giriş yapman ya da herhangi bir bilgi vermen gerekmez. Oyun verilerinin gönderildiği, bize ait bir sunucu yoktur. Oyunda bize ait bir analitik ya da kullanım ölçüm aracı da yoktur.</p>
+  <p>Biz senden kişisel veri toplamıyoruz. Oyunu oynamak için hesap açman, giriş yapman ya da herhangi bir bilgi vermen gerekmez. Oyun verilerinin gönderildiği, bize ait bir sunucu yoktur. Oyunun nasıl oynandığını anlamak için kullandığımız tek ölçüm aracı aşağıda anlatılan Google Firebase Analytics'tir.</p>
 
-  <h2>2. Cihazında saklananlar</h2>
+  <h2>2. Oyun istatistikleri (Google Firebase Analytics)</h2>
+  <p>Oyunun hangi bölümlerinin zor geldiğini, oyuncuların nerede bıraktığını ve neyi düzeltmemiz gerektiğini görmek için Google'ın Firebase Analytics hizmetini kullanıyoruz. Bu veriler bize tek tek kişiler olarak değil, toplu sayılar ve grafikler olarak görünür.</p>
+  <ul>
+    <li><b>Oyun içi adımlar.</b> İlk seferini yapman, araç ya da hat alman, seviye ve aşama atlaman, ödüllü reklam izlemen, mağaza ekranını açman ve satın alma denemesi gibi olaylar; bunlarla birlikte seviye ya da ürün kodu gibi sayılar.</li>
+    <li><b>Kullanım bilgileri.</b> Oyunu ne zaman ve ne kadar süre açtığın, uygulamanın sürümü.</li>
+    <li><b>Cihaz bilgileri.</b> Cihaz modeli, işletim sistemi sürümü, dil ve ülke ya da şehir düzeyinde yaklaşık konum (IP adresinden çıkarılır; kesin konumun toplanmaz).</li>
+    <li><b>Uygulama örneği kimliği.</b> Firebase'in bu kurulum için ürettiği rastgele bir kimlik. Uygulamayı silip yeniden kurduğunda yenilenir.</li>
+  </ul>
+  <p>Firma adın, seçtiğin il, yazdığın herhangi bir metin, adın, e-postan ya da telefon numaran gönderilmez. Firebase Analytics'i reklam amacıyla kullanmıyoruz: reklam kişiselleştirmesine ve reklam ölçümüne ilişkin ayarlar kapalıdır, bu veriler reklam göstermek için kullanılmaz ve kimseye satılmaz. Veriler Google'ın sunucularında işlenir ve Google Analytics veri saklama ayarına göre en fazla 2 ay ayrıntılı olarak saklanır; sonrasında yalnızca toplu raporlar kalır.</p>
+  <p>Uygulamayı cihazından sildiğinde cihazdaki ölçüm verisi ve uygulama örneği kimliği de silinir. Daha önce gönderilmiş veriler kimliğinle eşleşmediği için bunları kişi bazında silemeyiz; yine de bir talebin varsa bize yazabilirsin. Google'ın verileri nasıl işlediği: <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> ve <a href="https://firebase.google.com/support/privacy">Firebase'de gizlilik ve güvenlik</a>.</p>
+
+  <h2>3. Cihazında saklananlar</h2>
   <p>Oyunun çalışabilmesi için şu bilgiler yalnızca senin cihazında, uygulamanın kendi alanında saklanır:</p>
   <ul>
     <li>Oyun kaydın: firmana verdiğin ad, seçtiğin renk ve il, araçların, hatların ve ilerlemen.</li>
@@ -61,7 +73,7 @@
   <p>Bu bilgiler cihazından bize aktarılmaz. İlerlemeni oyunun içinden silebilirsin (Firma &gt; Ayarlar &gt; Oyunu sıfırla). Uygulamayı cihazından kaldırdığında uygulamanın cihazdaki verileri de silinir.</p>
   <p>Cihazını iCloud'a ya da bilgisayarına yedekliyorsan uygulamanın verileri de o yedeğin içinde yer alabilir. Bu yedeği Apple'ın yedekleme hizmeti yönetir; biz o yedeğe erişemeyiz.</p>
 
-  <h2>3. Reklamlar (Google AdMob)</h2>
+  <h2>4. Reklamlar (Google AdMob)</h2>
   <p>Oyunda yalnızca ödüllü reklam vardır: reklam, sen bir ödül almak için ilgili düğmeye dokunduğunda oynar. Kendiliğinden açılan reklam yoktur. Reklamlar Google'ın AdMob hizmetiyle gösterilir ve bu sırada bazı veriler doğrudan Google tarafından toplanıp işlenir. Google'ın kendi açıklamasına göre reklam yazılımı şunları toplayabilir:</p>
   <ul>
     <li><strong>Cihaz kimlikleri.</strong> Cihazın reklam kimliği (yalnızca aşağıdaki izni verirsen) ya da uygulamaya özgü başka cihaz kimlikleri.</li>
@@ -80,25 +92,25 @@
   <p>Google'ın verileri nasıl kullandığı hakkında: <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> ve <a href="https://policies.google.com/technologies/partner-sites">Google'ın, hizmetlerini kullanan uygulamalardan gelen bilgileri kullanma biçimi</a>.</p>
   <p>"Reklamsız" ürününü satın alırsan ödüller reklam gösterilmeden verilir.</p>
 
-  <h2>4. Satın alımlar (Apple)</h2>
+  <h2>5. Satın alımlar (Apple)</h2>
   <p>Uygulama içi satın alımlar Apple'ın App Store altyapısıyla yapılır. Kart numaran ve fatura bilgilerin gibi ödeme bilgilerini biz görmeyiz ve saklamayız. Uygulama yalnızca satın alımın gerçekleşip gerçekleşmediğini Apple'dan öğrenir ve bunu cihazında saklar; bu bilgi bize gönderilmez. Apple'ın verileri nasıl işlediği için <a href="https://www.apple.com/legal/privacy/">Apple Gizlilik Politikası</a>'na bakabilirsin.</p>
 
-  <h2>5. Bildirimler</h2>
+  <h2>6. Bildirimler</h2>
   <p>Oyun, seferin bittiğini ya da yolcu panosunun yenilendiğini hatırlatmak için bildirim gösterebilir. Bildirim izni, ilk hatırlatma planlanacağı zaman sorulur. Bu bildirimler cihazının içinde planlanır: bize ya da başka bir sunucuya bildirim adresi ya da başka bir veri gönderilmez. İzin vermesen de oyun çalışır; izni istediğin zaman iOS'ta Ayarlar &gt; Bildirimler bölümünden kapatabilirsin.</p>
 
-  <h2>6. Paylaşım</h2>
+  <h2>7. Paylaşım</h2>
   <p>Oyundaki "Paylaş" düğmesi, hazırlanan görseli iOS'un paylaşım sayfasına verir. Görselin nereye gideceğini sen seçersin; biz ne görseli ne de kiminle paylaştığını görürüz. Sen paylaşmadıkça hiçbir şey gönderilmez.</p>
 
-  <h2>7. Çocuklar</h2>
+  <h2>8. Çocuklar</h2>
   <p>Otobüs Firması Patronu çocuklara yönelik bir uygulama değildir. 13 yaşından küçüklerden bilerek kişisel veri toplamayız. Bir çocuğun bize kişisel veri ilettiğini düşünüyorsan aşağıdaki adresten bize yaz.</p>
 
-  <h2>8. Hakların</h2>
-  <p>Yaşadığın ülkenin kurallarına göre (örneğin Türkiye'de KVKK, Avrupa'da GDPR) kişisel verilerinle ilgili bilgi alma, düzeltme ya da silme gibi hakların olabilir. Biz senin hakkında kişisel veri tutmadığımız için elimizde düzeltilecek ya da silinecek bir kayıt bulunmaz; reklam verileriyle ilgili taleplerini Google'a iletmen gerekebilir. Yine de her sorun için bize yazabilirsin; elimizden geldiğince yardımcı oluruz.</p>
+  <h2>9. Hakların</h2>
+  <p>Yaşadığın ülkenin kurallarına göre (örneğin Türkiye'de KVKK, Avrupa'da GDPR) kişisel verilerinle ilgili bilgi alma, düzeltme ya da silme gibi hakların olabilir. Senin hakkında adına ya da iletişim bilgine bağlı bir kayıt tutmuyoruz; oyun istatistikleri yalnızca rastgele bir uygulama kimliğiyle toplanır. Reklam verileriyle ilgili taleplerini Google'a iletmen gerekebilir. Yine de her sorun için bize yazabilirsin; elimizden geldiğince yardımcı oluruz.</p>
 
-  <h2>9. Bu politikadaki değişiklikler</h2>
+  <h2>10. Bu politikadaki değişiklikler</h2>
   <p>Oyuna yeni bir özellik eklendiğinde ya da kullandığımız hizmetler değiştiğinde bu sayfayı güncelleriz. Sayfanın başındaki tarih son güncellemeyi gösterir.</p>
 
-  <h2>10. İletişim</h2>
+  <h2>11. İletişim</h2>
   <p>Sorular ve talepler için: <a href="mailto:askerdaimon@gmail.com">askerdaimon@gmail.com</a></p>
 
   <hr>
@@ -107,7 +119,8 @@
   <div lang="en">
     <p>Otobüs Firması Patronu is a single-player game published by İsmail Onur Ceylan. This is a short summary of the Turkish policy above.</p>
     <ul>
-      <li>There are no accounts. We do not ask for or collect personal information, we do not run a server, and the game contains no analytics tool of our own.</li>
+      <li>There are no accounts. We do not ask for or collect personal information, and we do not run a server.</li>
+      <li>To improve the game we use Google Firebase Analytics, which collects anonymous gameplay statistics: progress events (first trip, vehicle and route purchases, level-ups, rewarded ads, store screen), session information, device model, OS version and approximate (country or city level) location, linked to a random app instance ID. Your company name, any text you type, your name or contact details are never sent. Analytics data is not used for advertising and is not sold; advertising-related consent settings are turned off. Detailed data is retained for up to 2 months. Deleting the app removes the on-device identifier.</li>
       <li>Your game save, settings and the record of your purchases are stored only on your device. You can erase progress in the game (Firma &gt; Ayarlar &gt; Oyunu sıfırla) or by deleting the app. If you back up your device, the app's data may be part of that backup, which is managed by Apple.</li>
       <li>The game shows optional rewarded ads through Google AdMob, only when you tap a reward button. According to Google's own disclosure, its ads SDK may collect device identifiers, approximate location derived from the IP address, in-app interactions with ads, data about the ads you have seen, and diagnostic data (crash logs and performance), and uses them to deliver and measure ads and to prevent abuse. If you allow tracking in the iOS prompt, your device's advertising identifier may be shared with Google for personalized ads. If you do not allow it, you see non-personalized ads and still receive the reward. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
       <li>Purchases are handled by Apple. We never receive your payment details.</li>
